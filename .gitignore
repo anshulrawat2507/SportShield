@@ -1,0 +1,8 @@
+backend/.env
+backend/app/data/*.sqlite
+backend/app/uploads/*
+backend/app/sample_web_posts/*
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
